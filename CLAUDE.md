@@ -22,6 +22,11 @@
 - Create all git worktrees under `~/worktrees/`, as `~/worktrees/<repo>/<branch-slug>` (e.g. `git worktree add ~/worktrees/agentstate/time-fidelity -b fix/time-fidelity`) — never as siblings of the repo or inside it.
 - Remove a worktree (`git worktree remove`) once its branch is merged or abandoned.
 
+## Containers
+
+- On macOS prefer 'container'
+- clean up images post run (e.g.  --rm) 
+
 ## Architecture: Agents, Skills, and Scripts
 
 - **Agents** handle singularly focused tasks. Each agent owns one domain of expertise.
@@ -54,3 +59,5 @@
   - `~/.docker/config.json` — Container registry auth
   - `~/.config/` — XDG-standard application configs
 - Scripts should accept credential paths as flags or environment variables, not assume a single source.
+
+
